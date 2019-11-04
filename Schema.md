@@ -22,7 +22,7 @@
 |---------------|------------|---------------------------|
 |      `id`     | integer    | not null, primary key     |
 |    `title`    | string     | not null, indexed, unique |
-|   `user_id`   | string     | not null, indexed, unique |
+|   `user_id`   | string     | not null, indexed, unique, `foreign_key` |
 |    `album`    | string     | not null, indexed, unique |
 |    `genre`    | string     |                           |
 |  `created_at` | datetime   | not null                  |
@@ -37,8 +37,8 @@
 | `column name` | `datatype` | `details`             |
 |---------------|------------|-----------------------|
 |      `id`     | integer    | not null, primary key |
-|   `user_id`   | string     | not null              |
-|  `parent_id`  | integer    | not null              |
+|   `user_id`   | string     | not null, `foreign_key`              |
+|  `parent_id`  | integer    | not null, `foreign_key`              |
 |     `body`    | text       | not null              |
 | `parent_type` | string     | not null              |
 |  `created_at` | datetime   | not null              |
@@ -56,8 +56,8 @@ index on `parent_type`
 | `column name` | `datatype` | `details`             |
 |---------------|------------|-----------------------|
 |      `id`     | integer    | not null, primary key |
-|   `user_id`   | integer    | not null              |
-|   `song_id`   | integer    | not null              |
+|   `user_id`   | integer    | not null, `foreign_key`              |
+|   `song_id`   | integer    | not null, `foreign_key`              |
 |  `created_at` | datetime   | not null              |
 |  `updated_at` | datetime   | not null              |
 
@@ -71,7 +71,7 @@ index on `song_id`
 | `column name` | `datatype` | `details`             |
 |---------------|------------|-----------------------|
 |     `id`      | integer    | not null, primary key |
-|   `user_id`   | integer    | not null              |
+|   `user_id`   | integer    | not null, `foreign_key`              |
 |    `title`    | integer    | not null              |
 |  `created_at` | datetime   | not null              |
 |  `updated_at` | datetime   | not null              |
@@ -84,7 +84,7 @@ index on `user_id`
 | `column name` | `datatype` | `details`             |
 |---------------|------------|-----------------------|
 |     `id`      | integer    | not null, primary key |
-| `playlist_id` | integer    | not null              |
+| `playlist_id` | integer    | not null, `foreign_key`              |
 |   `song_id`   | integer    | not null              |
 |  `created_at` | datetime   | not null              |
 |  `updated_at` | datetime   | not null              |
