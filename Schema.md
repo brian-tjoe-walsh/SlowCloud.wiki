@@ -1,6 +1,6 @@
 ## Database Schema
 
-### `Users`
+### `users`
 
 | `column name`     | `datatype` | `details`                 |
 |-------------------|------------|---------------------------|
@@ -16,7 +16,7 @@
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 
-### `Songs`
+### `songs`
 
 | `column name` | `datatype` | `details`                 |
 |---------------|------------|---------------------------|
@@ -32,7 +32,7 @@
 * index on `user_id`
 * index on `title`
 
-### `Comments`
+### `comments`
 
 | `column name` | `datatype` | `details`             |
 |---------------|------------|-----------------------|
@@ -51,7 +51,7 @@ index on `user_id`
 index on `parent_id`
 index on `parent_type`
 
-### `Likes`
+### `likes`
 
 | `column name` | `datatype` | `details`             |
 |---------------|------------|-----------------------|
@@ -66,7 +66,7 @@ index on `parent_type`
 index on `user_id`
 index on `song_id`
 
-### `Playlist`
+### `playlists`
 
 | `column name` | `datatype` | `details`             |
 |---------------|------------|-----------------------|
@@ -79,7 +79,7 @@ index on `song_id`
 `user_id` references users
 index on `user_id`
 
-### `Playlist Songs`
+### `playlist_songs`
 
 | `column name` | `datatype` | `details`             |
 |---------------|------------|-----------------------|
