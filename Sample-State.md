@@ -36,7 +36,7 @@
         email: "musiclover33@gmail.com"
       }
     },
-    Comments: {
+    comments: {
       10: {
         id: 10,
         user_id:13,
@@ -56,7 +56,7 @@
         parent_type: "comment"
       }
     },
-    Likes: {
+    likes: {
       2: {
         id: 2,
         user_id:10,
@@ -70,14 +70,14 @@
         parent_type: "comment"
       }
     },
-    Playlist: {
+    playlist: {
       1: {
         id: 1,
         user_id: 13,
         title: "Simpin Music",
       }
     },
-    Playlist_Songs: {
+    playlistSongs: {
       1: {
         playlist_id: 1,
         song_id: 1,
