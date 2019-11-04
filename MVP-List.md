@@ -16,6 +16,6 @@ Logged in users can 'like' Songs.
 The like count is displayed for each chirp.
 ### 5. Playlists (2 days)
 Logged in users can compile songs onto personalized playlists.
-### 6. Search Songs (1 day)
-Users can search for other songs through title or username to see that user's profile.
+### 6. Users Page (1 day)
+Users have their own profile pages, listing out the songs they have uploaded, and playlists they've created.
 ### 7. Production README
