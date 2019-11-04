@@ -1,23 +1,25 @@
 The components are organized as follows:
 
-* Root
-** App
-NavBar
-(main component goes here)
-MusicPlayer
-The following routes, defined in App, will render components between NavBar and MusicPlayer.
+* `Root`
+  * `App`
+    * NavBar (main component goes here)
+    * `MusicPlayer`
+  
+The following routes, defined in `App`, will render components between `NavBar` and `MusicPlayer`.
+* /
+  * `Discover`
+    `BackgroundImage`
+    `TrendingList`
 
-/
-Splash
-HeroImage
-TrendingList
-/users/:id
-ProfileComponent
-SongIndex
-SongIndexItem
-/songs/:id
-SongProfileComponent
-CommentIndex
-CommentIndexItem
-/songs/upload
-UploadForm
+* `/users/:id`
+  * `ProfileComponent`
+  * `SongIndex`
+  * `SongIndexItem`
+
+* `/songs/:id`
+  * `SongProfileComponent`
+  * `CommentIndex`
+  * `CommentIndexItem`
+
+* `/songs/upload`
+  * `UploadForm`
