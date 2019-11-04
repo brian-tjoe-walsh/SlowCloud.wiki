@@ -24,3 +24,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 * `/songs/upload`
   * `UploadForm`
+
+* `/playlists/:id`
+  * `PlaylistProfileComponent`
+  * `SongIndex`
+  * `SongIndexItem`
+  * `CommentIndex`
+  * `CommentIndexItem`
