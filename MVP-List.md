@@ -16,6 +16,7 @@ Soundcloud is a music streaming platform that allows users to stream their favor
 * The like count is displayed for each chirp.
 ### 5. Playlists (2 days)
 * Logged in users can compile songs onto personalized playlists.
+* Playlists are displayed on user's profile page.
 ### 6. Users Page (1 day)
 * Users have their own profile pages, listing out the songs they have uploaded, and playlists they've created.
 ### 7. Production README
